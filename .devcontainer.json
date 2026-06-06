@@ -1,0 +1,4 @@
+{
+	"name": "ovyon/wheels-custom-integrations",
+	"image": "mcr.microsoft.com/devcontainers/base:bullseye"
+}
